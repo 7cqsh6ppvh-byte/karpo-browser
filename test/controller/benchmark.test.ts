@@ -29,7 +29,6 @@ describe("the benchmark configuration", () => {
       quickReasoning: "low",
       multiShow: true,
       openFullPage: true,
-      hideSpentHands: true,
       startPageInTask: true,
       pageInAnswers: true,
       today: "Wednesday, 18 November 2026",

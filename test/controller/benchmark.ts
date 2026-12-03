@@ -58,7 +58,6 @@ export function benchmarkControlOptions(started: number, now: Date): Omit<Contro
     quickReasoning: "low",
     multiShow: true,
     openFullPage: true,
-    hideSpentHands: true,
     startPageInTask: true,
     pageInAnswers: true,
     today: todayText(now),
